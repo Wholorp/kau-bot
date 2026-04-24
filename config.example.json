@@ -1,0 +1,25 @@
+{
+  "credentials": {
+    "username": "",
+    "password": "",
+    "totp_secret": ""
+  },
+  "bot_settings": {
+    "join_early_seconds": 60,
+    "check_interval_seconds": 30,
+    "enable_camera": false,
+    "enable_microphone": false,
+    "headless_mode": false,
+    "auto_logout": true,
+    "screenshot_on_join": true
+  },
+  "email_notifications": {
+    "enabled": false,
+    "smtp_server": "smtp.gmail.com",
+    "smtp_port": 587,
+    "sender_email": "",
+    "app_password": "",
+    "receiver_email": ""
+  },
+  "meetings": []
+}
